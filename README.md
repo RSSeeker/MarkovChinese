@@ -90,3 +90,5 @@ cargo build --release --offline
 - 阶数 `-n` 越大，句子越贴近语料原文、越通顺，但变化越少；`-n 1` 会很随机。
 - 换不同主题、更长的 `corpus.txt`，生成会更丰富。
 - 用 `-d` 换词典，观察切分结果变化。
+
+> 已配置 GitHub Actions：推送到 main 自动构建，打 v* tag 自动发布正式版。
