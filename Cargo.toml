@@ -1,0 +1,13 @@
+[package]
+name = "markov_chinese"
+version = "1.0.0"
+edition = "2021"
+description = "用马尔科夫链生成中文（词级/字符级），单文件 exe：命令行 + 原生 Win32 GUI"
+
+[lib]
+name = "markov_chinese"
+path = "src/lib.rs"
+
+[[bin]]
+name = "markov_chinese"
+path = "src/main.rs"

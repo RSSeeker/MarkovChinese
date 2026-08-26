@@ -1,0 +1,12 @@
+# 构建产物
+/target
+/markov_chinese.exe
+*.pdb
+
+# 测试 / 临时文件
+gui_shot.png
+screen_shot.png
+prompt_shot.png
+open_log.txt
+cli_out.txt
+*.rlib
