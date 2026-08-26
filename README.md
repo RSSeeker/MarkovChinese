@@ -92,3 +92,5 @@ cargo build --release --offline
 - 用 `-d` 换词典，观察切分结果变化。
 
 > 已配置 GitHub Actions：推送到 main 自动构建，打 v* tag 自动发布正式版。
+
+> CI: 推送到 main 会构建并上传 exe；打 v 标签或手动触发会发布 Release。
